@@ -1,0 +1,8 @@
+body { background: #faf7f2; color: #392b24; }
+.navbar, footer { background: #392b24; }
+.carousel-item img { width: 100%; height: 340px; object-fit: cover; }
+.producto img { width: 100%; height: 210px; object-fit: cover; }
+.btn-primary { background: #79513b; border-color: #79513b; }
+.btn-primary:hover { background: #573725; border-color: #573725; }
+.seccion { background: white; border: 1px solid #e8dfd4; border-radius: 8px; }
+@media (max-width: 576px) { .carousel-item img { height: 220px; } }
